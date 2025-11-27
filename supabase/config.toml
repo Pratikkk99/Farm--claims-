@@ -1,0 +1,7 @@
+project_id = "hprchmhnbcjinkjpygxa"
+
+[functions.farmer-chat]
+verify_jwt = false
+
+[functions.send-claim-notification]
+verify_jwt = false
